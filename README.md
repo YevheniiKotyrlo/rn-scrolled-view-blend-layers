@@ -1,79 +1,18 @@
-# rn-scrolled-view-blend-layers
+# A scrolled ReactViewGroup whose child blends draws nothing it scrolled into view
 
-![Build](https://github.com/YevheniiKotyrlo/rn-scrolled-view-blend-layers/workflows/Pre%20Merge%20Checks/badge.svg)
+React Native 0.90.0-nightly-20261128-32260ddbe, from the [React Native reproducer template](https://github.com/react-native-community/reproducer-react-native). `ScrolledView` (`ReproducerApp/android/app/src/main/java/com/reproducerapp/ScrolledViewManager.kt`) is a `ReactViewManager` whose `ReactViewGroup` scrolls its content with `View.scrollTo` by its `scrollOffset` prop. `App.tsx` renders three 100x100 yellow `ScrolledView`s with `overflow: 'hidden'` on a blue screen, each holding a red 100x100 child as far below its top as the box scrolls:
 
-This is your new React Native Reproducer project.
+1. `scrolled, child blends`: `scrollOffset` 100, the child with `mixBlendMode: 'multiply'`;
+2. `scrolled`: `scrollOffset` 100, the child without a blend mode;
+3. `child blends`: `scrollOffset` 0, the child with `mixBlendMode: 'multiply'`.
 
-# Reproducer TODO list
+Each box shows its red child, the multiply over yellow leaving red.
 
-- [x] 1. Create a new reproducer project.
-- [ ] 2. Git clone your repository locally.
-- [ ] 3. Edit the project to reproduce the failure you're seeing.
-- [ ] 4. Push your changes, so that Github Actions can run the CI.
-- [ ] 5. Make sure the repository is public and share the link with the issue you reported.
+## Steps
 
-# How to use this Reproducer
+By hand, on an Android 10 or later device:
 
-This project has been created with `npx @react-native-community/cli init` and is a vanilla React Native app.
+1. Build and install the release APK: `cd ReproducerApp && yarn install && cd android && ./gradlew assembleRelease && adb install -r app/build/outputs/apk/release/app-release.apk`.
+2. Open the app. The `scrolled` and `child blends` boxes show red; the `scrolled, child blends` box shows the blue screen behind it.
 
-> [!IMPORTANT]  
-> Make sure you have completed the [React Native - Environment Setup](https://reactnative.dev/docs/set-up-your-environment) so that you have a working environment locally.
-
-## Step 1: Start the Metro Server
-
-First, you will need to start **Metro**, the JavaScript _bundler_ that ships _with_ React Native.
-
-To start Metro, run the following command from the _root_ of your React Native project:
-
-```bash
-# using npm
-npm start
-
-# OR using Yarn
-yarn start
-```
-
-## Step 2: Start your Application
-
-Let Metro Bundler run in its _own_ terminal. Open a _new_ terminal from the _root_ of your React Native project. Run the following command to start your _Android_ or _iOS_ app:
-
-### For Android
-
-```bash
-# using npm
-npm run android
-
-# OR using Yarn
-yarn android
-```
-
-### For iOS
-
-First, make sure you install dependencies with:
-
-```bash
-cd ios && bundle install && bundle exec pod install
-```
-
-Then you can run the iOS app with:
-
-```bash
-# using npm
-npm run ios
-
-# OR using Yarn
-yarn ios
-```
-
-If everything is set up _correctly_, you should see your new app running in your _Android Emulator_ or _iOS Simulator_ shortly provided you have set up your emulator/simulator correctly.
-
-This is one way to run your app — you can also run it directly from within Android Studio and Xcode respectively.
-
-## Step 3: Modifying your App
-
-Now that you have successfully run the app, let's modify it.
-
-1. Open `App.tsx` in your text editor of choice and edit some lines.
-2. For **Android**: Press the <kbd>R</kbd> key twice or select **"Reload"** from the **Developer Menu** (<kbd>Ctrl</kbd> + <kbd>M</kbd> (on Window and Linux) or <kbd>Cmd ⌘</kbd> + <kbd>M</kbd> (on macOS)) to see your changes!
-
-   For **iOS**: Hit <kbd>Cmd ⌘</kbd> + <kbd>R</kbd> in your iOS Simulator to reload the app and see your changes!
+Scripted: `./reproduce.sh`, with one Android device attached (`ANDROID_SERIAL` picks one of several) and node, yarn and a JDK installed, builds and installs the app, takes a screenshot, and reads each box's colour at its middle. It exits 1 while the `scrolled, child blends` box shows anything but red and the other two red, 0 once it shows red too, and 2 when a step fails. The screenshot lands in `screenshot.png`.
