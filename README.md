@@ -1,6 +1,6 @@
 # A scrolled ReactViewGroup whose child blends draws nothing it scrolled into view
 
-React Native 0.90.0-nightly-20261128-32260ddbe, from the [React Native reproducer template](https://github.com/react-native-community/reproducer-react-native). `ScrolledView` (`ReproducerApp/android/app/src/main/java/com/reproducerapp/ScrolledViewManager.kt`) is a `ReactViewManager` whose `ReactViewGroup` scrolls its content with `View.scrollTo` by its `scrollOffset` prop. `App.tsx` renders three 100x100 yellow `ScrolledView`s with `overflow: 'hidden'` on a blue screen, each holding a red 100x100 child as far below its top as the box scrolls:
+React Native 0.90.0-nightly-20261210-94234a4e9, from the [React Native reproducer template](https://github.com/react-native-community/reproducer-react-native). `ScrolledView` (`ReproducerApp/android/app/src/main/java/com/reproducerapp/ScrolledViewManager.kt`) is a `ReactViewManager` whose `ReactViewGroup` scrolls its content with `View.scrollTo` by its `scrollOffset` prop. `App.tsx` renders three 100x100 yellow `ScrolledView`s with `overflow: 'hidden'` on a blue screen, each holding a red 100x100 child as far below its top as the box scrolls:
 
 1. `scrolled, child blends`: `scrollOffset` 100, the child with `mixBlendMode: 'multiply'`;
 2. `scrolled`: `scrollOffset` 100, the child without a blend mode;

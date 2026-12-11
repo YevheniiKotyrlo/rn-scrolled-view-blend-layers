@@ -1587,23 +1587,23 @@
     prompts "^2.4.2"
     semver "^7.5.2"
 
-"@react-native/asset-utils@0.90.0-nightly-20261128-32260ddbe":
-  version "0.90.0-nightly-20261128-32260ddbe"
-  resolved "https://registry.yarnpkg.com/@react-native/asset-utils/-/asset-utils-0.90.0-nightly-20261128-32260ddbe.tgz#bc7482ee07a153fba27466107bd1b8e8eca0abfc"
-  integrity sha512-Af2O7OyEDveDOhyRsOK09LcyKXBoFN6VYaPab/Tv8xezBhoG4ZG6DC5aCsPh2lvcPDmxxnDqu3h0rW+97nKdlw==
+"@react-native/asset-utils@0.90.0-nightly-20261210-94234a4e9":
+  version "0.90.0-nightly-20261210-94234a4e9"
+  resolved "https://registry.yarnpkg.com/@react-native/asset-utils/-/asset-utils-0.90.0-nightly-20261210-94234a4e9.tgz#5eb29df6db3b9ca09f6898134d0465d8bb1c829c"
+  integrity sha512-kF7oakrIfwauWwNrJQvcRaJ8yK7Awz9+TlHE/dTj2DOisk108ovMOWhJKHbuPvCG88rPii5PdGZg4N6oncUM6g==
 
-"@react-native/babel-plugin-codegen@0.90.0-nightly-20261128-32260ddbe":
-  version "0.90.0-nightly-20261128-32260ddbe"
-  resolved "https://registry.yarnpkg.com/@react-native/babel-plugin-codegen/-/babel-plugin-codegen-0.90.0-nightly-20261128-32260ddbe.tgz#deeb6757a2ce69fa8b0bcdcc62a38b626535ecca"
-  integrity sha512-JIyHEmWGmhNzhV6SoQsA/2pFl3SFARFEPgRv/GmL7NJuQWN8kg3sKh8xaO4iyrLd2NVyKleIhL8JUk1H+e121g==
+"@react-native/babel-plugin-codegen@0.90.0-nightly-20261210-94234a4e9":
+  version "0.90.0-nightly-20261210-94234a4e9"
+  resolved "https://registry.yarnpkg.com/@react-native/babel-plugin-codegen/-/babel-plugin-codegen-0.90.0-nightly-20261210-94234a4e9.tgz#eaa7603dfa9767a2b28270cea80f0aa30a6a43ea"
+  integrity sha512-Zpr6FFopIOn/b8WPPfEcls6g2Q/HjblzPvjH7OWTnZtze3TdQKTVZau9yrVHR9WfqApYZtXsWS8ZVk90244HPg==
   dependencies:
     "@babel/traverse" "^7.29.10"
-    "@react-native/codegen" "0.90.0-nightly-20261128-32260ddbe"
+    "@react-native/codegen" "0.90.0-nightly-20261210-94234a4e9"
 
-"@react-native/babel-preset@0.90.0-nightly-20261128-32260ddbe":
-  version "0.90.0-nightly-20261128-32260ddbe"
-  resolved "https://registry.yarnpkg.com/@react-native/babel-preset/-/babel-preset-0.90.0-nightly-20261128-32260ddbe.tgz#a15ac32c839cd45c60766e662653cf537e917367"
-  integrity sha512-TK70ixjaYY3gYKu5xhndCn69kbFGXukTpUnW0fnwzGrW9zO0+0xgTkAUMkBPsUfoqWC452xwM/PS6chncIynFA==
+"@react-native/babel-preset@0.90.0-nightly-20261210-94234a4e9":
+  version "0.90.0-nightly-20261210-94234a4e9"
+  resolved "https://registry.yarnpkg.com/@react-native/babel-preset/-/babel-preset-0.90.0-nightly-20261210-94234a4e9.tgz#faf8681fb7e63fc17a6d5345846828661128168d"
+  integrity sha512-KEryHWe/JkwkMcJnvkUJm7BbaYa4tsaNVy6FqZ5yA8QahbvLfZ6Gt8DtuS0D6KZ0meeqZpruDPU5l9u8hd3gTA==
   dependencies:
     "@babel/core" "^7.25.2"
     "@babel/plugin-proposal-export-default-from" "^7.24.7"
@@ -1629,15 +1629,15 @@
     "@babel/plugin-transform-typescript" "^7.25.2"
     "@babel/plugin-transform-unicode-property-regex" "^7.25.9"
     "@babel/plugin-transform-unicode-regex" "^7.24.7"
-    "@react-native/babel-plugin-codegen" "0.90.0-nightly-20261128-32260ddbe"
+    "@react-native/babel-plugin-codegen" "0.90.0-nightly-20261210-94234a4e9"
     babel-plugin-transform-flow-enums "^0.0.2"
     flow-parser "0.340.0"
     react-refresh "^0.14.0"
 
-"@react-native/codegen@0.90.0-nightly-20261128-32260ddbe":
-  version "0.90.0-nightly-20261128-32260ddbe"
-  resolved "https://registry.yarnpkg.com/@react-native/codegen/-/codegen-0.90.0-nightly-20261128-32260ddbe.tgz#a8fed15457d3ed4a550811840533c9d1bd62c9cc"
-  integrity sha512-b8iuFCzmc2SpD59XPmmdK3E+o6qi87MXPKlrNkwiHE8SvZmTOhf3pZaQu/rmLjxWsrFcrRsNeWNlWfeWd/CCOQ==
+"@react-native/codegen@0.90.0-nightly-20261210-94234a4e9":
+  version "0.90.0-nightly-20261210-94234a4e9"
+  resolved "https://registry.yarnpkg.com/@react-native/codegen/-/codegen-0.90.0-nightly-20261210-94234a4e9.tgz#f7e09dfa8c7738e3eef2460e7aa1d94ea294797c"
+  integrity sha512-uHn0HRGKisvKCXAVsj3rEqhITnV9MCOEoLAUgCSXmQY+wdVxIDIVngO9Tb97ZHh9muYGJr489p8woLnoN6MjNg==
   dependencies:
     "@babel/core" "^7.25.2"
     "@babel/parser" "^7.29.9"
@@ -1647,13 +1647,13 @@
     tinyglobby "^0.2.15"
     yargs "^17.6.2"
 
-"@react-native/community-cli-plugin@0.90.0-nightly-20261128-32260ddbe":
-  version "0.90.0-nightly-20261128-32260ddbe"
-  resolved "https://registry.yarnpkg.com/@react-native/community-cli-plugin/-/community-cli-plugin-0.90.0-nightly-20261128-32260ddbe.tgz#192c5ad80bdc5e409af47b81eec0c2b2bc131aa4"
-  integrity sha512-jUp7VwWgN1LntW+2AdxUlGxWwWid9IVP5EQB9shLswmz/2j0uMFo+ck2LBs9jLlS/ZK8aa3Tv7JgkUDlGWLJDA==
+"@react-native/community-cli-plugin@0.90.0-nightly-20261210-94234a4e9":
+  version "0.90.0-nightly-20261210-94234a4e9"
+  resolved "https://registry.yarnpkg.com/@react-native/community-cli-plugin/-/community-cli-plugin-0.90.0-nightly-20261210-94234a4e9.tgz#5f600031e6330a3cc89ed1723ff3182caa49fbbc"
+  integrity sha512-J534t5VFMCTGEpvHppTG/Yx0BcpEjsPLMcxN6H+RK51YoVmprSrOBHOf0W6Z9j+uelkDerRBB9LRFpypxp3g/g==
   dependencies:
-    "@react-native/asset-utils" "0.90.0-nightly-20261128-32260ddbe"
-    "@react-native/dev-middleware" "0.90.0-nightly-20261128-32260ddbe"
+    "@react-native/asset-utils" "0.90.0-nightly-20261210-94234a4e9"
+    "@react-native/dev-middleware" "0.90.0-nightly-20261210-94234a4e9"
     commander "^12.0.0"
     compression "^1.7.1"
     connect "^3.6.5"
@@ -1667,28 +1667,28 @@
     semver "^7.1.3"
     ws "^7.5.10"
 
-"@react-native/debugger-frontend@0.90.0-nightly-20261128-32260ddbe":
-  version "0.90.0-nightly-20261128-32260ddbe"
-  resolved "https://registry.yarnpkg.com/@react-native/debugger-frontend/-/debugger-frontend-0.90.0-nightly-20261128-32260ddbe.tgz#ba18baf7ecb9b45ce2802d3329881f2535c7d1e0"
-  integrity sha512-ir2zDT3zPFw4CqTWfdtDO6XESNF0icRhOp7q37koRVdm0DbmnRtQ/mEY9KLaMB2zMTO/uooOJDFezVDTglrvNQ==
+"@react-native/debugger-frontend@0.90.0-nightly-20261210-94234a4e9":
+  version "0.90.0-nightly-20261210-94234a4e9"
+  resolved "https://registry.yarnpkg.com/@react-native/debugger-frontend/-/debugger-frontend-0.90.0-nightly-20261210-94234a4e9.tgz#58ba7c301266bb2e89a7d21faa9f1250ea08c572"
+  integrity sha512-BN/u/4ylq+tuhvWTKiAUHo9p8qM2nNZArTOKei9j1KZcNjgwBNixDHLFm9AUPIKDIdmNhuuOAQ4DxSVfjp3LqQ==
 
-"@react-native/debugger-shell@0.90.0-nightly-20261128-32260ddbe":
-  version "0.90.0-nightly-20261128-32260ddbe"
-  resolved "https://registry.yarnpkg.com/@react-native/debugger-shell/-/debugger-shell-0.90.0-nightly-20261128-32260ddbe.tgz#3c31dbbcdc4a508f5decb45b82525518a5b461ac"
-  integrity sha512-q3HZVRtTultva/XKnTsTtlrrJDb/czWolN3kEWVEA0n7QdWwLJz/lIpn5eCRe+7n7h3oxFq630ckkODCuDpyWw==
+"@react-native/debugger-shell@0.90.0-nightly-20261210-94234a4e9":
+  version "0.90.0-nightly-20261210-94234a4e9"
+  resolved "https://registry.yarnpkg.com/@react-native/debugger-shell/-/debugger-shell-0.90.0-nightly-20261210-94234a4e9.tgz#f4b29ae112af4db9ca7a303e5b96008663dbf3b1"
+  integrity sha512-gtNfNBBPH+rd+CqGY+s00AZ/k02hBKY/f/R+JQGwh/VJS2S1thhvvlu8AXyyulUqggjnpqyHFjwsMURii+hDjw==
   dependencies:
     cross-spawn "^7.0.6"
     debug "^4.4.0"
     fb-dotslash "0.5.8"
 
-"@react-native/dev-middleware@0.90.0-nightly-20261128-32260ddbe":
-  version "0.90.0-nightly-20261128-32260ddbe"
-  resolved "https://registry.yarnpkg.com/@react-native/dev-middleware/-/dev-middleware-0.90.0-nightly-20261128-32260ddbe.tgz#c072c362a7a88e1301000b34c39c084b7e6dc921"
-  integrity sha512-Eg6ndvxq7osfM0QEsn1ZDiToW9/7CbJH13tMP0vNpLVoxGZqS0JsvW8btmTCXyCb15Kyl8XRqYVOHijI9LwTlg==
+"@react-native/dev-middleware@0.90.0-nightly-20261210-94234a4e9":
+  version "0.90.0-nightly-20261210-94234a4e9"
+  resolved "https://registry.yarnpkg.com/@react-native/dev-middleware/-/dev-middleware-0.90.0-nightly-20261210-94234a4e9.tgz#b7c379f0eb8dd426d0958cb50fd38c1733c9c0d5"
+  integrity sha512-jymQsm3xYS9TXhUAI5tGKfD4ja7wREUbP9GnXLQSLHKsMhW8ZS5n5lkFH0g3QuDR3LvUCLevVeHP/fE4/WGTIg==
   dependencies:
     "@isaacs/ttlcache" "^1.4.1"
-    "@react-native/debugger-frontend" "0.90.0-nightly-20261128-32260ddbe"
-    "@react-native/debugger-shell" "0.90.0-nightly-20261128-32260ddbe"
+    "@react-native/debugger-frontend" "0.90.0-nightly-20261210-94234a4e9"
+    "@react-native/debugger-shell" "0.90.0-nightly-20261210-94234a4e9"
     connect "^3.6.5"
     debug "^4.4.0"
     invariant "^2.2.4"
@@ -1697,14 +1697,14 @@
     serve-static "^1.16.2"
     ws "^7.5.10"
 
-"@react-native/eslint-config@0.90.0-nightly-20261128-32260ddbe":
-  version "0.90.0-nightly-20261128-32260ddbe"
-  resolved "https://registry.yarnpkg.com/@react-native/eslint-config/-/eslint-config-0.90.0-nightly-20261128-32260ddbe.tgz#99acfe610e880c8f60a1a0ff7897f784c2a7b614"
-  integrity sha512-Qy6D990cyq4kFdKfRk5y0dYtQdV+H90hUdVjrK4eEi2yatbF+RfGr9JqnlbabPu/rkQbF6FyPEx3KIXVDJ/CEA==
+"@react-native/eslint-config@0.90.0-nightly-20261210-94234a4e9":
+  version "0.90.0-nightly-20261210-94234a4e9"
+  resolved "https://registry.yarnpkg.com/@react-native/eslint-config/-/eslint-config-0.90.0-nightly-20261210-94234a4e9.tgz#d45b42b26f075d6660ec6bda2d1790d965d27fd8"
+  integrity sha512-S3rL3kbAkCUof+Oy3ozRmDY5/+5XWUgrYbTuxNlmK+Y5mz6mrqaqHYwzpWWTU+6KdedafIVFPs8WsZVChrEwNw==
   dependencies:
     "@babel/core" "^7.25.2"
     "@babel/eslint-parser" "^7.25.1"
-    "@react-native/eslint-plugin" "0.90.0-nightly-20261128-32260ddbe"
+    "@react-native/eslint-plugin" "0.90.0-nightly-20261210-94234a4e9"
     "@typescript-eslint/eslint-plugin" "^8.59.2"
     "@typescript-eslint/parser" "^8.59.2"
     eslint-config-prettier "^8.5.0"
@@ -1715,71 +1715,71 @@
     eslint-plugin-react-hooks "^7.0.1"
     eslint-plugin-react-native "^5.0.0"
 
-"@react-native/eslint-plugin@0.90.0-nightly-20261128-32260ddbe":
-  version "0.90.0-nightly-20261128-32260ddbe"
-  resolved "https://registry.yarnpkg.com/@react-native/eslint-plugin/-/eslint-plugin-0.90.0-nightly-20261128-32260ddbe.tgz#0b0897fa6e71581c910ff1f8db54128c4a59a23f"
-  integrity sha512-wtWjOg8QE5Im2xj5vfeL1Xmi3uQg1lXSiRsnYVKXxuiLfgLy6M5WluUOmbzFbYqctPhVK/+gHtrJkxJ2ZugJvA==
+"@react-native/eslint-plugin@0.90.0-nightly-20261210-94234a4e9":
+  version "0.90.0-nightly-20261210-94234a4e9"
+  resolved "https://registry.yarnpkg.com/@react-native/eslint-plugin/-/eslint-plugin-0.90.0-nightly-20261210-94234a4e9.tgz#9ccb78197c4719695b82394c53dcbaf52ffa2860"
+  integrity sha512-w1D6XRIVjqqoW8B6gzBD1HU3oA+pr0GBSvkgYrFGoN8Mi0DCqpfQZZWMLOHblPcTaaXSxpvkqTfSTx7fybUQCg==
 
-"@react-native/gradle-plugin@0.90.0-nightly-20261128-32260ddbe":
-  version "0.90.0-nightly-20261128-32260ddbe"
-  resolved "https://registry.yarnpkg.com/@react-native/gradle-plugin/-/gradle-plugin-0.90.0-nightly-20261128-32260ddbe.tgz#6d3521092e949a71f93a1199120d68f50a7fc38c"
-  integrity sha512-FWjy+Ta+32WLnrVe2pa8HWWF+Tfm/6xQtvXwXLbr1b/zA/X74RiXRcH4gDzatE+d1Ln7pomNuNhDGiW9DoMXcA==
+"@react-native/gradle-plugin@0.90.0-nightly-20261210-94234a4e9":
+  version "0.90.0-nightly-20261210-94234a4e9"
+  resolved "https://registry.yarnpkg.com/@react-native/gradle-plugin/-/gradle-plugin-0.90.0-nightly-20261210-94234a4e9.tgz#740eff1757610677102aea65a67b58cfa4d34c25"
+  integrity sha512-Ly1U9wW5xau+qEcMKNb5W3nB5S1bqPk5mOWle100+pnMLiJodz64GvOlpuOc38rKKY9gw51on2cYdhtT3FTusg==
 
-"@react-native/jest-preset@0.90.0-nightly-20261128-32260ddbe":
-  version "0.90.0-nightly-20261128-32260ddbe"
-  resolved "https://registry.yarnpkg.com/@react-native/jest-preset/-/jest-preset-0.90.0-nightly-20261128-32260ddbe.tgz#350ac4e5c4d7a5732ddadeb1527035976c76e532"
-  integrity sha512-iYc88+a4U5PvyBBQUA8AT8M42/ykBAVwazAgGyjqItKkA1qQ8s7ZlLc+f9F64yplBqVXiJtxp3gszxegJkIUYg==
+"@react-native/jest-preset@0.90.0-nightly-20261210-94234a4e9":
+  version "0.90.0-nightly-20261210-94234a4e9"
+  resolved "https://registry.yarnpkg.com/@react-native/jest-preset/-/jest-preset-0.90.0-nightly-20261210-94234a4e9.tgz#ffb76ca398c6a8038d0cc467e77605426feee4e7"
+  integrity sha512-zN/bpZHoRDCkMrrdJrFRL4z96LPKuhPPt6zO/win9lvqxdib4u4yQq4Rxl9tAcfT48d1MhFqRpfDi0o3CaXi5A==
   dependencies:
     "@babel/runtime" "^7.25.0"
     "@jest/create-cache-key-function" "^29.7.0"
-    "@react-native/js-polyfills" "0.90.0-nightly-20261128-32260ddbe"
+    "@react-native/js-polyfills" "0.90.0-nightly-20261210-94234a4e9"
     babel-jest "^29.7.0"
     jest-environment-node "^29.7.0"
     regenerator-runtime "^0.13.2"
 
-"@react-native/js-polyfills@0.90.0-nightly-20261128-32260ddbe":
-  version "0.90.0-nightly-20261128-32260ddbe"
-  resolved "https://registry.yarnpkg.com/@react-native/js-polyfills/-/js-polyfills-0.90.0-nightly-20261128-32260ddbe.tgz#14587cf91749b525de848652f5bb6cfe6eaf68bc"
-  integrity sha512-WMtsxgTyS6eOJH/sPRfILJ5HGlHny6k2Ek49pTcqzwdEhDvIp9OBgf9wGsX9tceuxckuZo0x2V4eG7+yzTWTvQ==
+"@react-native/js-polyfills@0.90.0-nightly-20261210-94234a4e9":
+  version "0.90.0-nightly-20261210-94234a4e9"
+  resolved "https://registry.yarnpkg.com/@react-native/js-polyfills/-/js-polyfills-0.90.0-nightly-20261210-94234a4e9.tgz#2d83d4319e0bd68f751a708372302ffc7921d4c6"
+  integrity sha512-iM7BloJ4s6QvEmRQTnEBOTZvw1F6r4z/KXrFLhPCZ+wkuRHNpgpBDVeP0qS70uAtRdp8OSWahg8AbmhMCM66Dg==
 
-"@react-native/metro-babel-transformer@0.90.0-nightly-20261128-32260ddbe":
-  version "0.90.0-nightly-20261128-32260ddbe"
-  resolved "https://registry.yarnpkg.com/@react-native/metro-babel-transformer/-/metro-babel-transformer-0.90.0-nightly-20261128-32260ddbe.tgz#6cd4bd25e369c35144a2e24605935b227858ac33"
-  integrity sha512-vI8ghpjYCPS3+QHAYbsd0tlJZVVo20xMjkyfwJXqNlwRdc24A7n4x7SS4Q9RSR52JrUi2Nin8TFyNVcXfXctnQ==
+"@react-native/metro-babel-transformer@0.90.0-nightly-20261210-94234a4e9":
+  version "0.90.0-nightly-20261210-94234a4e9"
+  resolved "https://registry.yarnpkg.com/@react-native/metro-babel-transformer/-/metro-babel-transformer-0.90.0-nightly-20261210-94234a4e9.tgz#a430ad58327d9a59aa41be3ac98cdcd227643663"
+  integrity sha512-ApWacrGz/IdFAS0MSU/1Rr7jh59mIpcI5FKt9c/92JWUYuYLMrW4sEpJ0gsrMEYCg9n0hS3LDo3VQfscMeQpug==
   dependencies:
     "@babel/core" "^7.25.2"
-    "@react-native/babel-preset" "0.90.0-nightly-20261128-32260ddbe"
+    "@react-native/babel-preset" "0.90.0-nightly-20261210-94234a4e9"
     flow-parser "0.340.0"
     nullthrows "^1.1.1"
 
-"@react-native/metro-config@0.90.0-nightly-20261128-32260ddbe":
-  version "0.90.0-nightly-20261128-32260ddbe"
-  resolved "https://registry.yarnpkg.com/@react-native/metro-config/-/metro-config-0.90.0-nightly-20261128-32260ddbe.tgz#7d98deda4ce6476831a3d198d32bbefa9906a96a"
-  integrity sha512-BiBp9kVaim+TA6yflPAghtsmGqWSaCZFTYj+RMCozdSqqoLkLxnYJutilXw/OJjj4Tu7dPoJOrG9W2RoNhkg1Q==
+"@react-native/metro-config@0.90.0-nightly-20261210-94234a4e9":
+  version "0.90.0-nightly-20261210-94234a4e9"
+  resolved "https://registry.yarnpkg.com/@react-native/metro-config/-/metro-config-0.90.0-nightly-20261210-94234a4e9.tgz#b9eea6ba59c29bb26de0b677a65147b0a04b850e"
+  integrity sha512-Ljzs6YkrnB/aUUlVN57+mPb8YLU380l1zc5yRnwW8yAiK2uRz5bj0mIMRmNx3GCtiao8Gh+m6ElbAAaiYz5KVw==
   dependencies:
-    "@react-native/js-polyfills" "0.90.0-nightly-20261128-32260ddbe"
-    "@react-native/metro-babel-transformer" "0.90.0-nightly-20261128-32260ddbe"
+    "@react-native/js-polyfills" "0.90.0-nightly-20261210-94234a4e9"
+    "@react-native/metro-babel-transformer" "0.90.0-nightly-20261210-94234a4e9"
     metro-config "^0.88.0"
 
-"@react-native/new-app-screen@0.90.0-nightly-20261128-32260ddbe":
-  version "0.90.0-nightly-20261128-32260ddbe"
-  resolved "https://registry.yarnpkg.com/@react-native/new-app-screen/-/new-app-screen-0.90.0-nightly-20261128-32260ddbe.tgz#c094c8c5b0f2d28238a4f889cd39836858e11122"
-  integrity sha512-DUJmUWNDXIDHzZAzI+91x5jkmQNhIjevSs6ZlL15WyEcAIDOJxkPn6KuFSs3kRAfBpjtGdcy9ZhRwcIPbwj+nw==
+"@react-native/new-app-screen@0.90.0-nightly-20261210-94234a4e9":
+  version "0.90.0-nightly-20261210-94234a4e9"
+  resolved "https://registry.yarnpkg.com/@react-native/new-app-screen/-/new-app-screen-0.90.0-nightly-20261210-94234a4e9.tgz#bb42bca5d7b12fedadae4a529bc7124edcc14a7c"
+  integrity sha512-v50k3vPReDdqM9XYG8k4P0FzJA/5KTbWJ7psyZGPtqnaMr4CU3nnVjLnUOAMK/9O0BvCub0kmvKfERyX9AerWA==
 
-"@react-native/normalize-colors@0.90.0-nightly-20261128-32260ddbe":
-  version "0.90.0-nightly-20261128-32260ddbe"
-  resolved "https://registry.yarnpkg.com/@react-native/normalize-colors/-/normalize-colors-0.90.0-nightly-20261128-32260ddbe.tgz#4fd37de7ec921f5d088f2be0dc5b098881fd5e28"
-  integrity sha512-C1hOmpGe4OZstszjNyUh5BzwcD8CRAXdEXQh6U1HdFb7woLcmQL5pcxi5DhK6hZcOQ/TEhrhOpyvt35r9n+BmQ==
+"@react-native/normalize-colors@0.90.0-nightly-20261210-94234a4e9":
+  version "0.90.0-nightly-20261210-94234a4e9"
+  resolved "https://registry.yarnpkg.com/@react-native/normalize-colors/-/normalize-colors-0.90.0-nightly-20261210-94234a4e9.tgz#70e8527e86a2fee195f69f3d74a7ee2c1c627965"
+  integrity sha512-+HqjgjWJ2km0g3MUt6foqPH/8BbNW+YwdJksd4H09Pv94aY/FAXar4Us47toff9JfVVznY+mKJE4/VTs0N2xqw==
 
-"@react-native/typescript-config@0.90.0-nightly-20261128-32260ddbe":
-  version "0.90.0-nightly-20261128-32260ddbe"
-  resolved "https://registry.yarnpkg.com/@react-native/typescript-config/-/typescript-config-0.90.0-nightly-20261128-32260ddbe.tgz#658d0d6bf4925fc42989742e4ca6e6091b00852e"
-  integrity sha512-AYOuTKUaQcO6t59i/FPCk3G63hhmbR/Csn93QRXiw6Cvy7WTpVswjdOCBJVjpinfUb79LWFDTh9dTnY7bW9U6w==
+"@react-native/typescript-config@0.90.0-nightly-20261210-94234a4e9":
+  version "0.90.0-nightly-20261210-94234a4e9"
+  resolved "https://registry.yarnpkg.com/@react-native/typescript-config/-/typescript-config-0.90.0-nightly-20261210-94234a4e9.tgz#d09017121c5385782c9c647408610b86784709a6"
+  integrity sha512-DIbGDkEjwVP09c/3HOjx55Sc8fMbNm2HQIobOep6bz+VfZyZv75hAyDTQLeOTg/ZViirVV4UqgoSG3Bzy5JwmQ==
 
-"@react-native/virtualized-lists@0.90.0-nightly-20261128-32260ddbe":
-  version "0.90.0-nightly-20261128-32260ddbe"
-  resolved "https://registry.yarnpkg.com/@react-native/virtualized-lists/-/virtualized-lists-0.90.0-nightly-20261128-32260ddbe.tgz#c3d8614c25dc947b874ece7909a5c0e6f00f2299"
-  integrity sha512-0EmxHgRg0e1WUduEhea8XiJjMZg65R20lDufQaPRm06OWj6RImkBDuEyO+SylfeskSCoCpKk+Wpo55tz/+wPzQ==
+"@react-native/virtualized-lists@0.90.0-nightly-20261210-94234a4e9":
+  version "0.90.0-nightly-20261210-94234a4e9"
+  resolved "https://registry.yarnpkg.com/@react-native/virtualized-lists/-/virtualized-lists-0.90.0-nightly-20261210-94234a4e9.tgz#0ad718aab3ce03b3d8010a5c2ed81f542f877875"
+  integrity sha512-cBMKyQMd6FVvyVb9rcp2fPonf5RThVcQ1StoRD3w0QlEm0dUr3Zg3bI+nCwzRlmdYIZCIXQzEGnkihr9YDWCCw==
   dependencies:
     invariant "^2.2.4"
     nullthrows "^1.1.1"
@@ -3652,10 +3652,10 @@ hasown@^2.0.2, hasown@^2.0.4:
   dependencies:
     function-bind "^1.1.2"
 
-hermes-compiler@260318099.0.8:
-  version "260318099.0.8"
-  resolved "https://registry.yarnpkg.com/hermes-compiler/-/hermes-compiler-260318099.0.8.tgz#82d3c39c0f89ca90b880538843b00be3c7a6cb86"
-  integrity sha512-gRG9IqjGkWs6QRdIUurtRUbB3M+RboPRcYtsu03EOSypzQZwusYoZK7F2YdAXPowNUU3Ur3xRlvdjA1tukRbQg==
+hermes-compiler@260318099.0.9:
+  version "260318099.0.9"
+  resolved "https://registry.yarnpkg.com/hermes-compiler/-/hermes-compiler-260318099.0.9.tgz#a6629db7761faaccca15bcbbab0cee14e337845a"
+  integrity sha512-nr70mKlNGwd88hfoo8tto9tGI6eqkFwX2Jx14q4+zfWCgbEX9wjHcGh1LnCtcg+KxDdctBfkJ8aSjuZ8Micmug==
 
 hermes-estree@0.25.1:
   version "0.25.1"
@@ -5323,23 +5323,23 @@ react-native-safe-area-context@^5.5.2:
   resolved "https://registry.yarnpkg.com/react-native-safe-area-context/-/react-native-safe-area-context-5.11.0.tgz#550f1bf2b3aa4d7d224647d07ac5de87a18cf5d5"
   integrity sha512-+QuWQSFt9N+GXg9SEGvB+nG1FdjDd8cTTNcNxZBARu5T0n490VsoRm7CsMkEkjY0mneA342LTpkqgOKxpt5tOQ==
 
-react-native@0.90.0-nightly-20261128-32260ddbe:
-  version "0.90.0-nightly-20261128-32260ddbe"
-  resolved "https://registry.yarnpkg.com/react-native/-/react-native-0.90.0-nightly-20261128-32260ddbe.tgz#52360411fb343a6b830a3cb2daa21f8a644d418a"
-  integrity sha512-l50edlBZe4uTPA1ayYXmZaglVngTiT2GoISKHVfDB/m/BYCfipoifvTn2nebVayhQgZLytur1M+VxysEmoHonA==
+react-native@0.90.0-nightly-20261210-94234a4e9:
+  version "0.90.0-nightly-20261210-94234a4e9"
+  resolved "https://registry.yarnpkg.com/react-native/-/react-native-0.90.0-nightly-20261210-94234a4e9.tgz#8ed97d16fc647ae804a36a8f6a6ee6cadcb19bed"
+  integrity sha512-PR/bOyGuq615BX+V4FUcJJM6Ro5Jujb1kjh8Az26SGblArXdzd+sIvnjyr3I2gUFcl+UfSm7IR/UwAtNrXc/lQ==
   dependencies:
-    "@react-native/asset-utils" "0.90.0-nightly-20261128-32260ddbe"
-    "@react-native/codegen" "0.90.0-nightly-20261128-32260ddbe"
-    "@react-native/community-cli-plugin" "0.90.0-nightly-20261128-32260ddbe"
-    "@react-native/gradle-plugin" "0.90.0-nightly-20261128-32260ddbe"
-    "@react-native/normalize-colors" "0.90.0-nightly-20261128-32260ddbe"
-    "@react-native/virtualized-lists" "0.90.0-nightly-20261128-32260ddbe"
+    "@react-native/asset-utils" "0.90.0-nightly-20261210-94234a4e9"
+    "@react-native/codegen" "0.90.0-nightly-20261210-94234a4e9"
+    "@react-native/community-cli-plugin" "0.90.0-nightly-20261210-94234a4e9"
+    "@react-native/gradle-plugin" "0.90.0-nightly-20261210-94234a4e9"
+    "@react-native/normalize-colors" "0.90.0-nightly-20261210-94234a4e9"
+    "@react-native/virtualized-lists" "0.90.0-nightly-20261210-94234a4e9"
     anser "^1.4.9"
     ansi-regex "^5.0.0"
     base64-js "^1.5.1"
     flow-enums-runtime "^0.0.6"
     flow-parser "0.340.0"
-    hermes-compiler "260318099.0.8"
+    hermes-compiler "260318099.0.9"
     invariant "^2.2.4"
     memoize-one "^6.0.0"
     metro-runtime "^0.88.0"
